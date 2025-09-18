@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development Course</title>
+</head>
+<body>
+      <h1>
+        <a href="../projectxx/day_00.html">Day 0</a>
+        <a href="../projectxx/day_01.html">Day 1</a>
+        <a href="../projectxx/day_02.html">Day 2</a>
+        <a href="../projectxx/day_03.html">Day 3</a>
+        <a href="../projectxx/home.html">Home</a>
+        <a href="../projectxx/day_05.html">Day 5</a>
+        <a href="../projectxx/about.html">ABOUT</a>
+      </h1>
+    <h2>Student Course Registration Form</h2>
+
+<form action="#" method="post">
+
+  <!-- Personal Details -->
+
+    <legend><b>Personal Details</b></legend>
+
+    <label for="fullName">Full Name:</label><br>
+    <input type="text" id="fullName" name="fullName" placeholder="Enter your name" required><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" placeholder="student@example.com" required><br><br>
+
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" name="password" required><br><br>
+
+    <label for="dob">Date of Birth:</label><br>
+    <input type="date" id="dob" name="dob"><br><br>
+
+    <label for="gender"><b>Gender:</b></label><br>
+    <input type="radio" id="male" name="gender" value="male">
+    <label for="male">Male</label>
+    <input type="radio" id="female" name="gender" value="female">
+    <label for="female">Female</label>
+    <input type="radio" id="other" name="gender" value="other">
+    <label for="other">Other</label><br><br>
+
+
+  <!-- Course Selection -->
+    <legend><b>Course Selection</b></legend>
+
+    <label for="course">Select Course:</label><br>
+    <select id="course" name="course" required>
+      <option value="">--Select Course--</option>
+      <option value="web">Web Development</option>
+      <option value="ai">Artificial Intelligence</option>
+      <option value="ds">Data Science</option>
+      <option value="ml">Machine Learning</option>
+    </select><br><br>
+
+    <p><b>Electives:</b></p>
+    <input type="checkbox" id="math" name="electives" value="math">
+    <label for="math">Mathematics</label>
+
+    <input type="checkbox" id="cs" name="electives" value="cs">
+    <label for="cs">Computer Science</label>
+
+    <input type="checkbox" id="eng" name="electives" value="eng">
+    <label for="eng">English</label><br><br>
+
+    <label for="session">Preferred Session:</label><br>
+    <input type="radio" id="morning" name="session" value="morning">
+    <label for="morning">Morning</label>
+    <input type="radio" id="evening" name="session" value="evening">
+    <label for="evening">Evening</label><br><br>
+
+
+  <!-- Additional Info -->
+    <legend><b>Additional Information</b></legend>
+
+    <label for="color">Favorite Color:</label><br>
+    <input type="color" id="color" name="color"><br><br>
+
+    <label for="skillLevel">Skill Level(CODING):</label><br>
+    <input type="range" id="skillLevel" name="skillLevel" min="0" max="10"><br><br>
+
+    <label for="resume">Upload Resume:</label><br>
+    <input type="file" id="resume" name="resume"><br><br>
+
+    <label for="comments">Comments / Questions:</label><br>
+    <textarea id="comments" name="comments" rows="4" cols="40" placeholder="Write here..."></textarea><br><br>
+
+
+  <!-- Form Buttons -->
+  <button type="submit">Register</button>
+  <button type="reset">Clear Form</button>
+
+</form>
+
+
+    
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DAY 03</title>
+  </head>
+  <body>
+      <h1>
+        <a href="./day_00.html">Day 0</a>
+        <a href="./day_01.html">Day 1</a>
+        <a href="./day_02.html">Day 2</a>
+        <a href="./home.html">Home</a>
+        <a href="./day_04.html">Day 4</a>
+        <a href="./day_05.html">Day 5</a>
+        <a href="./about.html">ABOUT</a>
+        <a href="../code/day_3.html">Day 3 code</a>
+      </h1>
+    </div>
+    <hr>
+        <ul>
+            <li>
+                <b>Path - </b> A path is the address or location of a file or resource in a computer or on the web, which tells the browser or program where to find it.
+                <ul>
+                    <li>
+                        <b>Realtive Path</b> - Specifies the location of a file relative to the current HTML file’s directory.
+                        <p>SYNTAX -  </p>
+            <pre>
+            &lt;img src="logo.png" alt="Logo"&gt;   <!-- Same folder -->
+            &lt;img src="images/logo.png" alt="Logo"&gt;   <!-- Subfolder -->
+            &lt;img src="../logo.png" alt="Logo"&gt;   <!-- Parent folder -->
+            </pre>
+                    </li>
+
+                    <li><b>Absolute Path </b> - Specifies the full location of a file or resource from the root directory or full URL.
+                    
+
+                        <p>SYNTAX - </p>
+            <pre>
+            &lt;img src="C:/Users/Username/Documents/images/logo.png" alt="Logo"&gt;
+            &lt;a href="https://www.example.com/page.html"&gt;Visit Page&lt;/a&gt;
+            </pre>
+                    </li>   
+                </ul>
+            </li>
+
+            <li><b>KNOWING ABOUT BOILER PLATE</b>
+                <p>An <strong>HTML boilerplate</strong> is a basic, standard template used to start a new HTML document. It includes the essential elements required for any web page to function properly in browsers.</p>
+
+                <img src="./image/BOILER plate.png" alt="BOILER PLATE" height="200px">
+                <p><strong>Typical Components:</strong></p>
+                <ul>
+                  <li><code>&lt;!DOCTYPE html&gt;</code> - Declares the document type.</li>
+                  <li><code>&lt;html lang="en"&gt;</code> - Root element with language attribute.</li>
+                  <li><code>&lt;head&gt;</code> - Contains metadata, title, and links to styles or scripts.</li>
+                  <li><code>&lt;meta charset="UTF-8"&gt;</code> - Sets character encoding.</li>
+                  <li><code>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</code> - Makes the page responsive.</li>
+                  <li><code>&lt;title&gt;</code> - Specifies the page title.</li>
+                  <li><code>&lt;body&gt;</code> - Contains the visible content of the page.</li>
+                </ul>
+
+                <p>
+                  Using an HTML boilerplate saves time and ensures your page follows basic standards for structure and responsiveness.
+                </p>
+
+            </li>
+            <li>
+
+                <h3>Difference Between No Boilerplate and Boilerplate</h3>
+
+                <table border="1">
+                  <tr>
+                    <th>Aspect</th>
+                    <th>No Boilerplate</th>
+                    <th>Boilerplate</th>
+                  </tr>
+                  <tr>
+                    <td>Structure</td>
+                    <td>Minimal HTML, often missing essential tags like &lt;html&gt;, &lt;head&gt;, &lt;meta&gt;.</td>
+                    <td>Complete HTML structure including &lt;!DOCTYPE&gt;, &lt;html&gt;, &lt;head&gt;, &lt;meta&gt;, and &lt;body&gt;.</td>
+                  </tr>
+                  <tr>
+                    <td>Responsiveness</td>
+                    <td>May not include viewport settings, so page may not be mobile-friendly.</td>
+                    <td>Includes <code>&lt;meta name="viewport"&gt;</code> for responsive design.</td>
+                  </tr>
+                  <tr>
+                    <td>Time Efficiency</td>
+                    <td>Requires adding tags manually each time.</td>
+                    <td>Ready-to-use template saves time when starting new projects.</td>
+                  </tr>
+                  <tr>
+                    <td>Standards</td>
+                    <td>May not follow web standards fully.</td>
+                    <td>Follows basic HTML standards and best practices.</td>
+                  </tr>
+                  <tr>
+                    <td>Ease of Use</td>
+                    <td>Beginners may forget essential tags, causing errors.</td>
+                    <td>Beginners can start coding immediately without missing essential tags.</td>
+                  </tr>
+                </table>
+            </li>
+
+            <li><b>NOTE :- </b> - some important tags to know
+              <ul>
+                <li>
+                  <strong>&lt;div&gt;</strong><br>
+                   A container element used to group other HTML elements.
+                   <p>SYNTAX -</p>
+                  <pre>
+                  <code>&lt;div&gt;Content goes here&lt;/div&gt;</code></pre>
+                </li>
+
+                <li>
+                  <strong>class</strong><br>
+                 <b>Definition:</b> An attribute used to assign a CSS class to one or more elements for styling or scripting.
+                   <p>SYNTAX -</p>
+                  <pre>
+                  <code>&lt;div class="myClass"&gt;Content&lt;/div&gt;</code></pre>
+                </li>
+
+                <li>
+                  <strong>id</strong><br>
+                  <b>Definition:</b> An attribute used to uniquely identify an HTML element.
+                   <p>SYNTAX -</p>
+                  <pre>
+                  <code>&lt;div id="uniqueId"&gt;Content&lt;/div&gt;</code></pre>
+                </li>
+
+                <li>
+                  <strong>&lt;header&gt;</strong><br>
+                  <b>Definition:</b> Represents the introductory content or navigational links of a page or section.
+                   <p>SYNTAX -</p>
+                  <pre>
+                  <code>&lt;header&gt;
+                  &lt;h1&gt;Website Title&lt;/h1&gt;
+                  &lt;/header&gt;</code></pre>
+                </li>
+
+                <li>
+                  <strong>&lt;footer&gt;</strong><br>
+                  <b>Definition:</b> Represents the footer section of a page or section, usually containing info like copyright.
+                   <p>SYNTAX -</p>
+                  <pre>
+                  <code>&lt;footer&gt;
+                  &lt;p&gt;&amp;copy; 2025 My Website&lt;/p&gt;
+                  &lt;/footer&gt;</code></pre>
+                </li>
+
+                <li>
+                  <strong>&lt;main&gt;</strong><br>
+                  <b>Definition:</b> Represents the main content of the page, unique to the document.
+                   <p>SYNTAX -</p>
+                  <pre>
+                  <code>&lt;main&gt;
+                  &lt;p&gt;Main content goes here&lt;/p&gt;
+                  &lt;/main&gt;</code></pre>
+                </li>
+              </ul>
+            </li>
+        </ul>
+  </body>
+</html>

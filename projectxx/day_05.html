@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DAY 05</title>
+  </head>
+  <body>
+      <h1>
+        <a href="./day_00.html">Day 0</a>
+        <a href="./day_01.html">Day 1</a>
+        <a href="./day_02.html">Day 2</a>
+        <a href="./day_03.html">Day 3</a>
+        <a href="./day_04.html">Day 4</a>
+        <a href="./home.html">Home</a>
+        <a href="./about.html">ABOUT</a>
+        <a href="../code/day_5.html">Day 5 code</a>
+      </h1>
+
+    <hr>
+    <h2>HTML MEDIA</h2>
+
+  <h3>Introduction</h3>
+  <ul>
+    <li>HTML Media refers to adding <b>video</b>, <b>audio</b>, and <b>interactive content</b> to web pages.</li>
+    <li>Before HTML5, browsers needed external plugins like Flash or QuickTime.</li>
+    <li>HTML5 introduced <code>&lt;video&gt;</code> and <code>&lt;audio&gt;</code> for native media support.</li>
+  </ul>
+
+  <h3>VIDEO TAG</h3>
+  <ul>
+    <li>Used to embed a video into a web page.</li>
+    <li>Supports attributes like <b>controls</b>, <b>autoplay</b>, <b>loop</b>, <b>muted</b>, <b>poster</b>.</li>
+  </ul>
+  <p>SYNTAX:</p>
+  <pre>
+        &lt;video src="video.mp4" controls&gt;&lt;/video&gt;
+  </pre>
+
+  <h3>VIDEO ATTRIBUTES</h3>
+  <ul>
+    <li><b>controls</b> - Shows play, pause, volume buttons.</li>
+    <li><b>autoplay</b> - Plays automatically (should use <b>muted</b> for compatibility).</li>
+    <li><b>loop</b> - Repeats the video once it ends.</li>
+    <li><b>poster</b> - Sets a preview image before playing.</li>
+    <li><b>width</b> / <b>height</b> - Set the video size.</li>
+  </ul>
+  <p>SYNTAX:</p>
+  <pre>
+          &lt;video src="video.mp4" width="640" height="360" autoplay muted loop poster="thumbnail.jpg" controls&gt;&lt;/video&gt;
+  </pre>
+
+  <h3>AUDIO TAG</h3>
+  <ul>
+    <li>Used to embed audio/music into a web page.</li>
+    <li>Similar attributes as video tag (controls, autoplay, loop, muted).</li>
+  </ul>
+  <p>SYNTAX:</p>
+  <pre>
+          &lt;audio src="song.mp3" controls&gt;&lt;/audio&gt;
+  </pre>
+
+  <h3>MULTIPLE SOURCES (PROFESSIONAL METHOD)</h3>
+  <ul>
+    <li>Different browsers support different file formats (MP4, WebM, Ogg).</li>
+    <li>Use &lt;source&gt; to provide multiple video/audio files as fallback.</li>
+    <li>Browser picks the first supported source.</li>
+  </ul>
+  <p>SYNTAX:</p>
+  <pre>
+          &lt;video controls poster="thumbnail.jpg"&gt;
+            &lt;source src="video.webm" type="video/webm"&gt;
+            &lt;source src="video.mp4" type="video/mp4"&gt;
+            Sorry, your browser doesn't support videos.
+          &lt;/video&gt;
+  </pre>
+
+  <h3>TRACK TAG (CAPTIONS / SUBTITLES)</h3>
+  <ul>
+    <li>Improves accessibility with subtitles/captions.</li>
+    <li>Uses WebVTT (.vtt) files.</li>
+    <li>Supports multiple languages with <b>label</b> and <b>srclang</b>.</li>
+  </ul>
+  <p>SYNTAX:</p>
+  <pre>
+          &lt;video controls&gt;
+            &lt;source src="video.mp4" type="video/mp4"&gt;
+            &lt;track src="captions_en.vtt" kind="captions" srclang="en" label="English"&gt;
+            &lt;track src="captions_es.vtt" kind="subtitles" srclang="es" label="Español"&gt;
+          &lt;/video&gt;
+  </pre>
+
+  <h3>ENTITY CODES</h3>
+  <ul>
+    <li>Used to display reserved characters like &lt; and &gt; in HTML.</li>
+    <li>Supports currency, math, and symbol characters.</li>
+  </ul>
+  <p><b>EXAMPLES:</b></p>
+  <table border="1" cellpadding="5">
+    <tr><th>Symbol</th><th>Entity Name</th><th>Entity Number</th></tr>
+    <tr><td>&lt;</td><td>&amp;lt;</td><td>&amp;#60;</td></tr>
+    <tr><td>&gt;</td><td>&amp;gt;</td><td>&amp;#62;</td></tr>
+    <tr><td>&amp;</td><td>&amp;amp;</td><td>&amp;#38;</td></tr>
+    <tr><td>©</td><td>&amp;copy;</td><td>&amp;#169;</td></tr>
+    <tr><td>™</td><td>&amp;trade;</td><td>&amp;#8482;</td></tr>
+  </table>
+
+  <h3>FOOTER WITH COPYRIGHT</h3>
+  <p>SYNTAX:</p>
+  <pre>
+          &lt;footer&gt;
+            &lt;p&gt;Copyright &amp;copy; 2025 My Website. All rights reserved.&lt;/p&gt;
+          &lt;/footer&gt;
+  </pre>
+  </body>
+</html>

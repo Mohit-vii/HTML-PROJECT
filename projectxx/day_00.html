@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+      <h1>
+        <a href="./home.html">Home</a>
+        <a href="./day_01.html">Day 1</a>
+        <a href="./day_02.html">Day 2</a>
+        <a href="./day_03.html">Day 3</a>
+        <a href="./day_04.html">Day 4</a>
+        <a href="./day_05.html">Day 5</a>
+        <a href="./about.html">ABOUT</a>
+      </h1>
+    <hr>
+
+    <h1>Web Development Course</h1>
+
+      <ol>
+        <li>
+          <h2>How Does Internet Work</h2>
+
+          <h3>Principle 1: The Need to Share Information</h3>
+          <p>We need to transfer data from one computer to another. The simplest method is to use a cable and send bits (1s and 0s) as signals. This forms a basic <b>direct link</b>.</p>
+
+          <h3>Principle 2: The Problem of Scale</h3>
+          <p>Direct links don't scale for many computers. The solution is a <b>Switch</b> which connects all computers in a <b>Local Network</b>.</p>
+
+          <h3>Principle 3: The Problem of Connecting Networks</h3>
+          <p>Multiple networks connect using a <b>Router</b>. The internet is a "network of networks" connected by routers.</p>
+
+          <h3>Principle 4: Addressing</h3>
+          <p>Every device needs a unique identifier — this is called an <b>IP Address</b>. Routers forward messages based on IP addresses.</p>
+
+          <h3>Principle 5: Reliability and Fairness</h3>
+          <p>Large data is broken into <b>Packets</b> with:</p>
+          <ul>
+            <li>Payload (data)</li>
+            <li>Source & Destination IP</li>
+            <li>Packet number for order</li>
+          </ul>
+          <p>The rules for sending and reassembling data are called <b>TCP/IP Protocol</b>.</p>
+
+          <h3>Summary</h3>
+          <ol>
+            <li>Direct link between two computers.</li>
+            <li>Switch creates a Local Network.</li>
+            <li>Routers connect networks.</li>
+            <li>IP addresses uniquely identify devices.</li>
+            <li>Packets + TCP/IP make data transfer reliable.</li>
+          </ol>
+        </li>
+
+        <li>
+          <h2>IP Address</h2>
+          <p><b>IPv4:</b> 32-bit address (0-255 in four parts). Total ~4.3 billion addresses.</p>
+
+          <h3>Public IP Address</h3>
+          <ul>
+            <li>Globally unique, assigned by ISP.</li>
+            <li>Used to identify your network on the internet.</li>
+            <li>Seen by websites and servers.</li>
+          </ul>
+
+          <h3>Private IP Address</h3>
+          <ul>
+            <li>Used inside local network (home, office).</li>
+            <li>Does not need to be globally unique.</li>
+            <li>Common ranges:
+              <ul>
+                <li>10.0.0.0 - 10.255.255.255</li>
+                <li>172.16.0.0 - 172.31.255.255</li>
+                <li>192.168.0.0 - 192.168.255.255</li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+
+        <li>
+          <h2>IPv6</h2>
+          <p><b>IPv6:</b> 128-bit address, written in hexadecimal (e.g. 2001:0db8:85a3:0000:...). It solves the problem of IPv4 exhaustion and supports a huge number of devices.</p>
+        </li>
+
+        <li>
+          <h2>MAC Address</h2>
+          <p>MAC is a unique 48-bit hardware address for each device.</p>
+          <ul>
+            <li>Formats:
+              <ul>
+                <li>Colon: 3C:22:FB:A3:B4:C5</li>
+                <li>Hyphen: 3C-22-FB-A3-B4-C5</li>
+                <li>Period: 3c22.fba3.b4c5</li>
+              </ul>
+            </li>
+            <li>Used for identification at hardware level.</li>
+          </ul>
+
+          <h3>Find MAC Address</h3>
+          <p><b>Windows:</b> Use <code>ipconfig /all</code> or <code>getmac /v</code><br>
+          <b>MacOS:</b> Use <code>ifconfig</code> in terminal.</p>
+        </li>
+
+        <li>
+          <h2>Port Number</h2>
+          <p>Port numbers (0-65535) identify services on a machine. They are divided into:</p>
+          <ol>
+            <li><b>Well-Known Ports (0-1023):</b> HTTP (80), HTTPS (443), DNS (53), SSH (22)</li>
+            <li><b>Registered Ports (1024-49151):</b> App-specific (e.g., 3000 for React, 27017 for MongoDB)</li>
+            <li><b>Dynamic Ports (49152-65535):</b> Temporary ports used by clients for outgoing requests</li>
+          </ol>
+        </li>
+
+        <li>
+          <h2>DNS (Domain Name System)</h2>
+          <p>DNS translates human-readable domains into IP addresses.</p>
+          <ol>
+            <li><b>Local Cache:</b> Browser → OS → Router</li>
+            <li><b>Recursive Resolver:</b> ISP's or public DNS server does lookup</li>
+            <li><b>Root Servers:</b> Point to TLD servers (.com, .org, etc.)</li>
+            <li><b>TLD Servers:</b> Point to authoritative servers</li>
+            <li><b>Authoritative Servers:</b> Provide the final IP address</li>
+          </ol>
+          <p>The browser then connects to the server using the IP and the correct port (e.g., port 443 for HTTPS).</p>
+        </li>
+      </ol>
+
+  </body>
+</html>

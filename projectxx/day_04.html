@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DAY 04</title>
+  </head>
+  <body>
+      <h1>
+        <a href="./day_00.html">Day 0</a>
+        <a href="./day_01.html">Day 1</a>
+        <a href="./day_02.html">Day 2</a>
+        <a href="./day_03.html">Day 3</a>
+        <a href="./home.html">Home</a>
+        <a href="./day_05.html">Day 5</a>
+        <a href="./about.html">ABOUT</a>
+        <a href="../code/day_4.html">Day 4 code</a>
+      </h1>
+
+      <ul>
+        <li><b>&lt;form&gt; – </b>Container for all input fields and tells browser to treat them as a single submission.
+          <p>SYNTAX -</p>
+          <pre>
+          &lt;form&gt;
+              ...form fields here...
+          &lt;/form&gt;
+          </pre>
+        </li>
+
+        <li><b>&lt;input&gt; – </b>Creates a user input box. The <b>type</b> attribute decides its behavior.
+          <p>SYNTAX -</p>
+          <pre>         &lt;input type="text"&gt;</pre>
+        </li>
+
+        <li><b>&lt;label&gt; – </b>Provides a caption for an input box. Connects with <b>for</b> + <b>id</b> to improve accessibility.
+          <p>SYNTAX -</p>
+          <pre>
+          &lt;label for="firstName"&gt;First Name:&lt;/label&gt;
+          &lt;input type="text" id="firstName"&gt;
+          </pre>
+        </li>
+
+        <li><b>id – </b>Unique identifier for element inside page.</li>
+        <li><b>for – </b>Connects label with matching input id for click + screen reader support.</li>
+        <li><b>name – </b>Acts as the "key" when form data is sent to server.</li>
+
+        <li><b>Submit Button – </b>Sends data to server.
+          <p>SYNTAX -</p>
+          <pre>           &lt;input type="submit" value="Submit"&gt;</pre>
+          OR using button tag:
+          <p>SYNTAX -</p>
+          <pre>
+          &lt;button type="submit"&gt;  
+              &lt;strong&gt;Submit&lt;/strong&gt; Your Order
+          &lt;/button&gt;
+          </pre>
+        </li>
+
+        <li><b>Radio Buttons – </b>Allow user to pick only ONE option per group (same <b>name</b>).
+          <p>SYNTAX -</p>
+          <pre>
+          &lt;input type="radio" name="gender" value="male"&gt; Male
+          &lt;input type="radio" name="gender" value="female"&gt; Female
+          </pre>
+        </li>
+
+        <li><b>Checkboxes – </b>Allow selecting MULTIPLE options.
+          <p>SYNTAX -</p>
+          <pre>
+          &lt;input type="checkbox" name="toppings" value="cheese"&gt; Cheese
+          &lt;input type="checkbox" name="toppings" value="pepperoni"&gt; Pepperoni
+          </pre>
+        </li>
+
+        <li><b>&lt;textarea&gt; – </b>Used for multi-line input like comments.
+          <p>SYNTAX -</p>
+          <pre>         &lt;textarea rows="4" cols="50"&gt;&lt;/textarea&gt;</pre>
+        </li>
+
+        <li><b>&lt;select&gt; &lt;option&gt; – </b>Dropdown menu for many options.
+          <p>SYNTAX -</p>
+          <pre>
+          &lt;select name="country"&gt;
+              &lt;option value="in"&gt;India&lt;/option&gt;
+              &lt;option value="us"&gt;USA&lt;/option&gt;
+          &lt;/select&gt;     
+          </pre>
+        </li>
+
+        <li><b>Special Input Types – </b>HTML5 provides more user-friendly fields:
+          <ul>
+            <li><b>type="password"</b> – Hides characters as dots.</li>
+            <li><b>type="number"</b> – Accepts numbers only (supports min & max).</li>
+            <li><b>type="date"</b> – Opens date picker.</li>
+            <li><b>type="color"</b> – Opens color picker.</li>
+            <li><b>type="range"</b> – Creates a slider.</li>
+            <li><b>type="file"</b> – Lets user upload a file.</li>
+          </ul>
+        </li>
+
+        <li><b>placeholder – </b>Shows hint text inside box.
+          <p>SYNTAX -</p>
+          <pre>          &lt;input type="text" placeholder="Enter Name"&gt;</pre>
+        </li>
+
+        <li><b>required – </b>Makes a field mandatory before submission.
+          <p>SYNTAX -</p>
+          <pre>          &lt;input type="email" required&gt;</pre>
+        </li>
+      </ul>
+
+      <li><b>Button vs Input (submit)</b> – 
+        Using <code>&lt;button&gt;</code> instead of <code>&lt;input type="submit"&gt;</code> is preferred because:
+        <ul>
+          <li><b>More Flexible:</b> Can contain text, icons, or HTML inside it.</li>
+          <li><b>Better Styling:</b> Easier to style with CSS.</li>
+          <li><b>Supports Multiple Types:</b> <code>type="submit"</code>, <code>type="reset"</code>, or <code>type="button"</code>.</li>
+        </ul>
+      </li>
+  </body>
+</html>
